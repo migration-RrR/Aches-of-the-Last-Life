@@ -28,7 +28,7 @@ jobs:
       - name: Add Android platform
         run: npx cap add android
       - name: Landscape + fullscreen
-        run: |
+        run: | 
           sed -i 's/<activity/<activity android:screenOrientation="sensorLandscape"/' android/app/src/main/AndroidManifest.xml
           sed -i 's|</style>|<item name="android:windowFullscreen">true</item></style>|g' android/app/src/main/res/values/styles.xml
       - name: App icon (Эйдан)
