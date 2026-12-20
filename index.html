@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Ashes of the Last Life</title>
+<meta name="claude:search" content="Ashes of the Last Life (A Dark Fantasy Tale, «Пепел последней жизни») — пиксельная 2D экшен-RPG в браузере в духе классических Zelda. Играешь рыцарем Эйданом: бьёшь мечом, перекатываешься, качаешься, выполняешь задания, сражаешься с Лесным Стражем. Управление с клавиатуры и сенсорное.">
+<link rel="stylesheet" href="css/font.css">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div id="w"><canvas id="c"></canvas></div><canvas id="tx"></canvas>
+<div id="mn"></div>
+<div id="ctl">
+<div id="js"><div id="jb" class="oct"><i class="oct"></i></div><div class="ar" style="left:66px;top:20px" data-a="u"></div><div class="ar" style="left:66px;bottom:20px" data-a="d"></div><div class="ar" style="left:20px;top:66px" data-a="l"></div><div class="ar" style="right:20px;top:66px" data-a="r"></div><div id="kn" class="oct"><i class="oct"></i></div></div>
+<div class="b big" data-k="Space" style="right:10px;bottom:10px;width:100px;height:100px"><div class="f" style="--c:#b8434a"></div></div><div class="b " data-k="ShiftLeft" style="right:116px;bottom:10px;width:54px;height:54px"><div class="f" style="--c:#3f86a8"></div></div><div class="b " data-k="KeyE" style="right:38px;bottom:112px;width:52px;height:52px"><div class="f" style="--c:#5f8f4c"></div></div><div class="b s" data-k="KeyQ" style="right:98px;top:4px;width:36px;height:36px"><div class="f" style="--c:#c2456a"></div></div><div class="b s" data-k="KeyI" style="right:140px;top:4px;width:36px;height:36px"><div class="f" style="--c:#8a6a3a"></div></div><div class="b s" data-k="KeyP" style="right:182px;top:4px;width:36px;height:36px"><div class="f" style="--c:#4a5a6a"></div></div>
+</div>
+<script src="js/audio-rbd.js"></script>
+<script src="js/world.js"></script>
+<script src="js/scenery.js"></script>
+<script src="js/game.js"></script>
+<div id="ash-root" class="ash-mi" role="application" aria-label="Ashes of the Last Life">
+<canvas id="ash-cv"></canvas>
+<div id="ash-vig"></div>
+<div id="ash-bars"></div>
+<div id="ash-menu">
+<header class="ash-logo"><h1><span class="ash-l1">Ashes</span><span class="ash-l2">of the Last Life</span></h1><div class="ash-div"><i></i></div><p class="ash-sub">A Dark Fantasy Tale</p></header>
+<nav class="ash-btns" aria-label="Main menu">
+<button class="ash-btn" id="ash-new" type="button"><span>New Game</span></button>
+<button class="ash-btn" id="ash-cont" type="button"><span>Continue</span></button>
+<button class="ash-btn" id="ash-set" type="button"><span>Settings</span></button>
+<button class="ash-btn" id="ash-about" type="button"><span>About</span></button>
+</nav>
+<p class="ash-hint" id="ash-hint">♪ коснитесь экрана или нажмите клавишу — включится музыка</p>
+<p class="ash-ver">Пепел последней жизни</p>
+<a id="ash-apk" class="ash-apk" href="https://github.com/migration-rrr/ashes-of-the-last-life/releases/latest/download/ashes-of-the-last-life.apk" target="_blank" rel="noopener">⬇ Скачать APK для Android</a>
+</div>
+<div id="ash-txt" aria-live="polite"></div>
+<div id="ash-final"><h1 style="margin:0"><span class="ash-l1">Ashes</span><span class="ash-l2">of the Last Life</span></h1></div>
+<button id="ash-skip" type="button" aria-label="Skip intro">SKIP <b>»</b></button>
+<div id="ash-panel" role="dialog" aria-modal="true"><div class="ash-card"><h2 id="ash-ph"></h2><div id="ash-pb"></div><button class="ash-btn ash-mini" id="ash-pc" type="button"><span>Back</span></button></div></div>
+<div id="ash-black"></div>
+</div>
+<script src="js/intro.js"></script>
+<script src="js/platform.js"></script></body></html>
